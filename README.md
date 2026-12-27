@@ -8,7 +8,7 @@ def handle_login():
     email = email_input.get()
     password = password_input.get()
 
-    if email == 'nitish@gmail.com' and password == '1234':
+    if email == 'anuraggiri1296@gmail.com' and password == 'Anurag@21':
         messagebox.showinfo('Yayyy','Login Successful')
     else:
         messagebox.showerror('Error','Login Failed')
